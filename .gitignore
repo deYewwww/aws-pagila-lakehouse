@@ -1,0 +1,68 @@
+# =========================================
+# Secrets & credentials — NEVER commit
+# =========================================
+.env
+.env.*
+*.env
+.aws/
+credentials
+config
+*.pem
+*.key
+secrets/
+
+# =========================================
+# Python
+# =========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# =========================================
+# Data files — don't commit datasets
+# =========================================
+*.parquet
+*.csv
+*.json
+!package.json
+!package-lock.json
+!iam/*.json
+sample.parquet
+data/
+downloads/
+
+# =========================================
+# OS junk
+# =========================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# =========================================
+# IDE
+# =========================================
+.vscode/
+.idea/
+*.iml
+
+# =========================================
+# Logs
+# =========================================
+*.log
+logs/
+
+# =========================================
+# draw.io backup files
+# =========================================
+*.drawio.bkp
